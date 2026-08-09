@@ -5,6 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A rapid-learning, student-led pathway for designing open sensor packages for 200 scientifically interesting locations across the Solar System.">
   <meta name="theme-color" content="#031817">
+  <link rel="icon" href="assets/aura-navicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/aura-navicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/aura-navicon-180.png">
+  <link rel="manifest" href="site.webmanifest">
   <title>Learning hops: Aura Direct Hardware</title>
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
@@ -24,8 +28,8 @@
       <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Overview</a><span aria-hidden="true">/</span><span aria-current="page">Learning hops</span></nav>
         <p class="eyebrow">Design far away. Learn close to home.</p>
-        <h1>A draft map of two hundred destinations. Thousands of first steps.</h1>
-        <p class="lede">The project’s draft catalogue proposes about 200 candidate focal points for Solar System observation. Students, universities, working engineers and AI copilots test and improve the catalogue while sensor packages, launch ideas and silicon architectures evolve in parallel.</p>
+        <h1>Two hundred observation focal points. Infinite ways to begin.</h1>
+        <p class="lede">The supplied research sets a design challenge around about 200 focal points for Solar System observation. Students, universities, working engineers and AI copilots create, test and reshape the list while sensor packages, launch ideas and silicon architectures evolve in parallel.</p>
       </div>
     </header>
 
@@ -41,7 +45,7 @@
         </figure>
         <figure class="photo-card">
           <img src="assets/sdnx-kolhapur-news-2019.jpeg" alt="Marathi-language newspaper clipping with an event-stage photograph and a small rocket-launch photograph" width="945" height="2048" loading="lazy">
-          <figcaption><strong>Local news record</strong>User-supplied Marathi-language clipping dated 7 June 2019. Formal citation pairs it with an independent translation and confirmed publication details.</figcaption>
+          <figcaption><strong>Local news record</strong>User-supplied Marathi-language clipping dated 7 June 2019. A formal citation still needs an independent translation and confirmed publication details.</figcaption>
         </figure>
       </div>
       <div class="container" style="margin-top: 1rem">
@@ -59,7 +63,7 @@
       </div>
       <div class="container brief-template" aria-label="Optional prompts for an open sensor package brief">
         <div class="brief-field"><small>Focal point</small><span>Where is the package going, and for how long?</span></div>
-        <div class="brief-field"><small>Question</small><span>What observable could change our understanding?</span></div>
+        <div class="brief-field"><small>Question</small><span>What observable changes our understanding?</span></div>
         <div class="brief-field"><small>Environment</small><span>Radiation, heat, cold, dust, pressure, vibration, distance.</span></div>
         <div class="brief-field"><small>Sensors</small><span>What does the team choose to sense, and with what range, resolution and calibration?</span></div>
         <div class="brief-field"><small>Compute</small><span>What happens locally, and what travels to Earth or elsewhere?</span></div>
@@ -82,7 +86,7 @@
         <article class="card violet"><span class="evidence build">Working experiment</span><h3 style="margin-top:.7rem">Earth analogue</h3><p>Test heat, cold, vacuum, vibration, radio loss or intermittent power with whatever safe equipment a team controls; add university or specialist facilities when their equipment is useful.</p></article>
         <article class="card coral"><span class="evidence research">Research</span><h3 style="margin-top:.7rem">Hosted or university flight</h3><p>Fly a self-contained experiment with a university CubeSat, hosted payload or other licensed programme. The team owns its inquiry while the host operates the shared command, safety and spectrum interfaces.</p></article>
         <article class="card"><span class="evidence research">Research</span><h3 style="margin-top:.7rem">Resilient hybrid computer</h3><p>A radiation-tolerant MCU handles command, reset and recovery while a higher-performance commercial off-the-shelf (COTS) Arm/FPGA device remains a replaceable experiment, supported by watchdogs, error-correcting code (ECC), current limiting and safe modes.</p></article>
-        <article class="card gold"><span class="evidence build">Working experiment</span><h3 style="margin-top:.7rem">Small-batch silicon experiments</h3><p>Student teams model any architecture immediately and send small designs through open-PDK, Tiny Tapeout or MPW routes whenever useful. Accessible fabrication often uses mature nodes. Leading-edge and flight-qualified silicon explore different physics, costs and mission questions in parallel.</p></article>
+        <article class="card gold"><span class="evidence build">Working experiment</span><h3 style="margin-top:.7rem">Small-batch silicon experiments</h3><p>Student teams model any architecture immediately and send small designs through open-PDK, Tiny Tapeout or MPW routes whenever useful. Accessible fabrication often uses mature nodes. Leading-edge silicon and silicon tested for flight environments explore different physics, costs and mission questions in parallel.</p></article>
       </div>
     </section>
 
@@ -92,7 +96,7 @@
           <p class="eyebrow">Space-hardened does not mean smallest</p>
           <h2>Choose the node for the mission.</h2>
           <p>Space electronics face total ionising dose, displacement damage and single-event effects. Smaller geometries improve performance and sometimes dose tolerance, while dense, low-voltage logic sometimes becomes more sensitive to single-event upsets.</p>
-          <p>Radiation-hard-by-design techniques include redundancy, error correction, spacing, isolation, watchdogs and recoverable safe modes. Radiation qualification applies to the actual part and mission environment, not to an Arm logo or node label.</p>
+          <p>Radiation-hard-by-design draws on redundancy, error correction, spacing, isolation, watchdogs and recoverable safe modes. Radiation evidence belongs to the actual part and mission environment, rather than an Arm logo or node label.</p>
           <p><a href="https://www.esa.int/gsp/ACT/projects/radiation_hardness/">ESA: radiation-hardness at scaled nodes ↗</a><br><a href="https://parts.jpl.nasa.gov/radiation-effects/">NASA/JPL: radiation effects ↗</a></p>
         </div>
         <article class="card gold">
@@ -114,7 +118,7 @@
 
     <section class="section" id="space-weather">
       <div class="container section-head">
-        <div><p class="eyebrow">First shared observatory</p><h2>A space-weather learning hub.</h2></div>
+        <div><p class="eyebrow">A shared observatory</p><h2>A space-weather learning hub.</h2></div>
         <div><p class="lede">Alongside Solar System swarm design, teams fuse existing public feeds with small local sensors and digital twins.</p><p>The supplied notes already sketch magnetometers, energetic-particle detectors, solar-wind plasma measurements, imaging and spectroscopy; event rules; data provenance; XR views; and delay-tolerant storage. That is a strong curriculum when each claim is classified and every alert has an accountable source.</p></div>
       </div>
       <div class="container grid-3">

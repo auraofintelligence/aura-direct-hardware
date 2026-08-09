@@ -14,6 +14,9 @@ const pageIds = new Map();
 for (const [file, html] of pageText) {
   if (!/<html\s+lang="en-AU">/i.test(html)) fail(file, 'missing lang="en-AU"');
   if (!/<meta\s+name="viewport"/i.test(html)) fail(file, 'missing viewport meta');
+  if (!/<link\s+rel="icon"/i.test(html)) fail(file, 'missing favicon');
+  if (!/<link\s+rel="apple-touch-icon"/i.test(html)) fail(file, 'missing Apple touch icon');
+  if (!/<link\s+rel="manifest"/i.test(html)) fail(file, 'missing web app manifest');
   if (!/<main\s+id="main"/i.test(html)) fail(file, 'missing main landmark');
   if ((html.match(/<h1\b/gi) ?? []).length !== 1) fail(file, 'must contain exactly one h1');
   if ((html.match(/aria-current="page"/gi) ?? []).length < 1) fail(file, 'must mark the current page in navigation or breadcrumbs');
@@ -27,6 +30,18 @@ for (const [file, html] of pageText) {
   for (const match of html.matchAll(/<img\b[^>]*>/gi)) {
     if (!/\salt="[^"]*"/i.test(match[0])) fail(file, 'image without alt text');
   }
+}
+
+const manifestFile = 'site.webmanifest';
+try {
+  const manifest = JSON.parse(readFileSync(join(root, manifestFile), 'utf8'));
+  if (!manifest.name || !manifest.short_name) fail(manifestFile, 'missing name or short_name');
+  if (!Array.isArray(manifest.icons) || manifest.icons.length < 2) fail(manifestFile, 'needs at least two icon sizes');
+  for (const icon of manifest.icons ?? []) {
+    if (!icon.src || !existsSync(resolve(root, icon.src))) fail(manifestFile, `missing icon file: ${icon.src ?? '(unset)'}`);
+  }
+} catch (error) {
+  fail(manifestFile, `invalid JSON: ${error.message}`);
 }
 
 for (const [file, html] of pageText) {

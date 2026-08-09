@@ -4,6 +4,6 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "check": "node --check script.js && node tools/validate.mjs"
+    "check": "node --check script.js && node tools/validate.mjs && node tools/tone-check.mjs"
   }
 }

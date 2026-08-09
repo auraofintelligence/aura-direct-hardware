@@ -1,6 +1,6 @@
 # Aura Direct Hardware
 
-An open, source-led pathway for taking the Aura of Intelligence towards local-first hardware, custom silicon and a decentralised global compute commons: XR wearables, food computers, industrial processing, place-aware infrastructure and an expanding Space Web.
+An open, source-led field for taking the Aura of Intelligence towards local-first hardware, custom silicon and a decentralised global compute commons: XR wearables, food computers, industrial processing, place-aware infrastructure and an expanding Space Web.
 
 This public-interest research site invites parallel work across simulation, agent design, software, FPGA, small-batch silicon and deployment, while naming the interfaces where experiments affect other people or shared systems.
 
@@ -17,10 +17,10 @@ Open `index.html` directly, or serve the folder with any small static web server
 - `applications.html`: XR, food, industry, subterranean planning and satellite networks
 - `commons.html`: the 40,000-town compute-container scenario, open Sensorium, energy pathways and Space Web
 - `place.html`: Minjerribah, Brisbane–Kaohsiung and local capability
-- `governance.html`: self-sovereign exploration, public-interest ownership and shared-consequence boundaries
+- `governance.html`: self-sovereign exploration, public-interest ownership and shared-consequence interfaces
 - `sources.html`: primary sources, supplied notes and evidence labels
-- `licence.html`: styled public explanation of the repository licence stack
+- `licence.html`: styled public explanation of the Strange But True Public Source Licence
 
 ## Licence
 
-Site code is MIT licensed. Original written content is CC BY 4.0. Future hardware design files are intended to use CERN-OHL-P-2.0 unless a component requires another compatible open licence. See `LICENSE.md`.
+Aura Direct Hardware is shared under the Strange But True Public Source Licence. Personal, educational, artistic, research, community and other non-commercial exploration is welcome with clear attribution. Commercial and corporate rights remain reserved to Luke Nathan Hayes. Third-party and independently contributed material keeps its own stated terms. See `LICENSE.md`.

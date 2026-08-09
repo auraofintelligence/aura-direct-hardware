@@ -3,8 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Build-now and research pathways for Aura in XR, food computers, industry, subterranean digital twins and island-to-space networks.">
+  <meta name="description" content="Open application branches for Aura across XR, food systems, industry, subterranean digital twins and island-to-space networks.">
   <meta name="theme-color" content="#031817">
+  <link rel="icon" href="assets/aura-navicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/aura-navicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/aura-navicon-180.png">
+  <link rel="manifest" href="site.webmanifest">
   <title>Applications: Aura Direct Hardware</title>
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
@@ -23,39 +27,39 @@
     <header class="page-hero">
       <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Overview</a><span aria-hidden="true">/</span><span aria-current="page">Applications</span></nav>
-        <p class="eyebrow">A shared intelligence layer, separate safety cases</p>
-        <h1>One commons. Five very different machines.</h1>
-        <p class="lede">Aura can share models, identity, data formats and human controls across products. It cannot share one casual safety assumption across eyewear, food, machinery, tunnels and spacecraft.</p>
+        <p class="eyebrow">Shared intelligence, many physical realities</p>
+        <h1>One commons. Every machine opens another adventure.</h1>
+        <p class="lede">Carry models, identity, data formats and human controls between creations. Eyewear, food systems, machinery, tunnels, spacecraft and inventions still unnamed each bring distinct physics, relationships and consequences.</p>
       </div>
     </header>
 
     <section class="section">
       <div class="container section-head">
-        <div><p class="eyebrow">Common architecture</p><h2>Keep intelligence beside safety, not in place of it.</h2></div>
-        <p>The Linux/AI application plane may suggest, visualise and optimise. Risk assessment determines the independent controls, diagnostics, redundancy, protection and safety integrity actually required for each product. A deterministic controller can be one component; timing alone does not make it safety-rated.</p>
+        <div><p class="eyebrow">Common architecture</p><h2>Compose the planes in any form.</h2></div>
+        <p>Start with the person, a model, a controller, a sensor or an entirely different arrangement. The planes exchange evidence without collapsing into each other. Where physical hazards touch people, property or ecosystems, the risk picture shapes independent controls, diagnostics, redundancy, protection and safe states. Deterministic timing describes one property, rather than a complete safety case.</p>
       </div>
       <div class="container grid-4">
-        <article class="card"><p class="kicker">Human plane</p><h3>Intent + consent</h3><p class="muted">The person sees the recommendation, evidence, uncertainty and consequence before accepting.</p></article>
+        <article class="card"><p class="kicker">Human plane</p><h3>Intent + consent</h3><p class="muted">Recommendations, evidence, uncertainty and consequences sit beside each person’s own response.</p></article>
         <article class="card gold"><p class="kicker">AI plane</p><h3>Local inference</h3><p class="muted">A chosen Arm or other processor runs models, language, vision, planning and the digital-twin interface.</p></article>
-        <article class="card violet"><p class="kicker">Control plane</p><h3>Risk-matched control</h3><p class="muted">Where physical hazards exist, real-time control and independent protection enforce the limits, diagnostics and safe states chosen from the hazard analysis.</p></article>
+        <article class="card violet"><p class="kicker">Control plane</p><h3>Risk-shaped control</h3><p class="muted">Where physical hazards exist, real-time control and independent protection carry the limits, diagnostics and safe states revealed by hazard analysis.</p></article>
         <article class="card coral"><p class="kicker">Physical plane</p><h3>Measured world</h3><p class="muted">Sensors, actuators, power, radios, heat and failure are validated for the actual product environment.</p></article>
       </div>
     </section>
 
     <section class="section" id="xr">
       <div class="container section-head">
-        <div><p class="eyebrow">XR wearables</p><h2>Raven is Linux-based. Its core is not open source.</h2></div>
-        <div><p class="lede">Raven Prism is a useful direct-on-glasses prototype platform because Raven describes a Linux foundation, 64-bit Arm compute, local apps/models and third-party hooks.</p><p>But the public <code>raven-framework</code> licence explicitly says it is source-available and <strong>not open source</strong>; it grants no general right to use, modify or distribute the framework without permission. Raven’s starter project uses MIT, but that does not open RavenOS, the core framework or hardware design.</p></div>
+        <div><p class="eyebrow">XR wearables</p><h2>Which wearable branch fits your experiment?</h2></div>
+        <div><p class="lede">Raven Prism offers a direct-on-glasses prototype platform through its Linux foundation, 64-bit Arm compute, local apps and models, and third-party hooks.</p><p>The public <code>raven-framework</code> licence describes a source-available proprietary core rather than open source. Broader use, modification and distribution rest on a separate agreement. Raven’s starter project uses MIT; RavenOS, the core framework and hardware design sit under different terms.</p></div>
       </div>
         <div class="container table-wrap">
           <table>
           <caption>Current smart-glasses development paths and their openness boundaries</caption>
           <thead><tr><th>Path</th><th>What is promising</th><th>What is actually open</th><th>Aura role</th></tr></thead>
           <tbody>
-            <tr><td><strong>Raven Prism</strong></td><td>Linux underneath, Arm, local applications/models, privacy-oriented physical controls.</td><td>Starter app: MIT. Core framework: source-available proprietary. RavenOS/hardware design files not publicly open.</td><td>Benchmark and integration reference; negotiate rights before depending on the core.</td></tr>
+            <tr><td><strong>Raven Prism</strong></td><td>Linux underneath, Arm, local applications and models, privacy-oriented physical controls.</td><td>Starter app: MIT. Core framework: source-available proprietary. RavenOS and hardware design files are not publicly open.</td><td>Benchmark and integration reference. Dependence on the core begins with an explicit rights agreement.</td></tr>
             <tr><td><strong>MentraOS + Mentra hardware</strong></td><td>Cross-compatible smart-glasses application stack; open hardware repository.</td><td>Public repositories identify MIT licensing for the OS and open-glasses work.</td><td>Strong open development path, with phone/runtime architecture constraints measured honestly.</td></tr>
-            <tr><td><strong>Brilliant Labs</strong></td><td>Developer-facing glasses and public hardware/software repositories.</td><td>Licence varies by repository; check the exact Frame/Halo component before reuse.</td><td>Open-design comparator and possible field prototype platform.</td></tr>
-            <tr><td><strong>Snapdragon AR platform</strong></td><td>Purpose-built low-power vision/AI and distributed glasses-plus-host architectures.</td><td>Commercial platform and SDK; not open silicon.</td><td>Performance and productisation reference when an open board cannot meet power/thermal needs.</td></tr>
+            <tr><td><strong>Brilliant Labs</strong></td><td>Developer-facing glasses and public hardware and software repositories.</td><td>Licence varies by repository. Reuse follows the terms attached to the exact Frame or Halo component.</td><td>Open-design comparator and possible field prototype platform.</td></tr>
+            <tr><td><strong>Snapdragon AR platform</strong></td><td>Purpose-built low-power vision/AI and distributed glasses-plus-host architectures.</td><td>Commercial platform and SDK; silicon design remains proprietary.</td><td>Performance and productisation reference for experiments beyond the present power and thermal envelope of open boards.</td></tr>
           </tbody>
         </table>
       </div>
@@ -66,27 +70,27 @@
         <a class="button" href="https://github.com/Mentra-Community/OpenSourceSmartGlasses">Mentra open hardware ↗</a>
         <a class="button" href="https://github.com/orgs/brilliantlabsAR/repositories">Brilliant Labs repositories ↗</a>
       </div>
-      <div class="narrow callout coral" style="margin-top:1rem"><p><strong>Product-safety boundary:</strong> open software or a qualified processor does not make eyewear safe. A wearable prototype still needs the applicable optical or laser eye-safety assessment, skin-contact thermal limits, battery and charging safety, radio-frequency exposure and Australian RCM compliance, accessibility, and clear bystander camera/audio privacy controls.</p></div>
+      <div class="narrow callout coral" style="margin-top:1rem"><p><strong>Interfaces with bodies and shared space:</strong> open software and a processor describe parts of the wearable, rather than the safety of the whole. Optical and laser exposure, skin-contact heat, batteries, charging, radio-frequency exposure, Australian RCM compliance, accessibility and bystander camera or audio privacy each carry their own evidence and consequences.</p></div>
     </section>
 
     <section class="section" id="food">
       <div class="container grid-2">
         <div>
           <p class="eyebrow">In-home food computer</p>
-          <h2>A room-scale learning biosphere, not an automatic doctor.</h2>
-          <p>A credible first node joins pantry, garden and fermentation observations: temperature, humidity, light, moisture, calibrated pH and electrical-conductivity instruments where appropriate, energy, water, inventory and harvest. Local AI finds patterns and offers suggestions; the person accepts or rejects them. Sensors and models alone cannot establish that food is safe.</p>
-          <p>Validated process limits and the applicable food-safety management system govern heating, pumps, dosing, pressure and food handling. Risk-assessed controls and physical fail-safes remain independent of the AI. The appliance works offline and shares only selected, consented data.</p>
+          <h2>Compose a room-scale learning biosphere.</h2>
+          <p>Begin with pantry, garden, fermentation, energy, water, inventory, harvest or another curiosity. Temperature, humidity, light, moisture, calibrated pH and electrical-conductivity instruments create different views of the living system. Local AI finds patterns and offers possibilities; each person follows, changes or rejects them. Food safety rests on validated processes and measurements rather than a sensor or model by itself.</p>
+          <p>Heating, pumps, dosing, pressure and food handling connect to validated process limits and the food-safety system relevant to the setting. Risk-shaped controls and physical fail-safes remain independent of the AI. Offline operation and chosen, consented sharing leave the data relationship with the household.</p>
           <p><a href="https://auraofintelligence.github.io/mineral-moonshots/briefs/auto-farm.html">Related Mineral Moonshots food brief ↗</a></p>
         </div>
         <article class="card gold">
-          <p class="kicker">Medical and biosafety boundary</p>
-          <h3>No pathogen or human-sample culture. No autonomous diagnosis or treatment.</h3>
+          <p class="kicker">Food, health and laboratory interfaces</p>
+          <h3>Different experiments meet different settings and responsibilities.</h3>
           <ul class="plain-list">
-            <li>Household food fermentation is limited to validated food processes, calibrated checks and appropriate hygiene controls.</li>
-            <li>Covered food businesses still follow the applicable FSANZ food-safety management requirements.</li>
-            <li>Human biospecimens, pathogens and clinical experiments belong in qualified laboratories with ethics and biosafety oversight.</li>
-            <li>If software diagnoses, treats, clinically monitors or recommends treatment, Australian medical-device rules may apply.</li>
-            <li>No health claim is inferred from a microbiome sensor or model correlation.</li>
+            <li>Household food fermentation draws on established food processes, calibrated checks and hygiene evidence.</li>
+            <li>FSANZ food-safety management rules attach to covered food businesses.</li>
+            <li>Human biospecimens, pathogens and clinical experiments bring purpose-built laboratories, ethics relationships and biosafety oversight into the work.</li>
+            <li>Australian medical-device rules attach according to the function and claims of software that diagnoses, treats, clinically monitors or recommends treatment.</li>
+            <li>A microbiome sensor or model correlation begins a health question; it is not a health conclusion.</li>
           </ul>
           <p><a href="https://www.tga.gov.au/resources/guidance/understanding-how-we-regulate-software-based-medical-devices">TGA: software-based medical devices ↗</a><br><a href="https://www.nhmrc.gov.au/research-policy/ethics/national-statement-ethical-conduct-human-research">NHMRC National Statement ↗</a></p>
         </article>
@@ -95,34 +99,34 @@
 
     <section class="section" id="industry">
       <div class="container section-head">
-        <div><p class="eyebrow">Industrial processing</p><h2>AI assists. Risk-assessed safety functions protect.</h2></div>
-        <p class="lede">A useful Aura industrial node can inspect material, schedule energy, detect anomalies and help operators understand the process. It must not become the only layer preventing a hazardous motion, heat, pressure, dose or release.</p>
+        <div><p class="eyebrow">Industrial processing</p><h2>Where does intelligence meet an independent safe state?</h2></div>
+        <p class="lede">An Aura industrial node inspects material, schedules energy, detects anomalies and helps operators understand a process. Hazardous motion, heat, pressure, dose or release brings an independent protection relationship, so an AI fault does not become the hazard.</p>
       </div>
       <div class="container grid-3">
-        <article class="card"><span class="tag">Application</span><h3 style="margin-top:1rem">Industrial Arm computer</h3><p>Runs Linux, vision, language, historian, digital twin and operator interface. It may fail without defeating the safe state.</p></article>
-        <article class="card gold"><span class="tag">Control</span><h3 style="margin-top:1rem">PLC / real-time controller</h3><p>Owns deterministic sequences, alarms, physical limits and authorised control commands.</p></article>
-        <article class="card violet"><span class="tag">Safety</span><h3 style="margin-top:1rem">Safety system</h3><p>Independent interlocks, emergency stops, guards, shutdown paths and a documented safety lifecycle derived from the machine risk assessment. A certified component does not certify the whole machine.</p></article>
+        <article class="card"><span class="tag">Application</span><h3 style="margin-top:1rem">Industrial Arm computer</h3><p>Runs Linux, vision, language, historian, digital twin and operator interface. Its failure leaves the safe state intact.</p></article>
+        <article class="card gold"><span class="tag">Control</span><h3 style="margin-top:1rem">PLC / real-time controller</h3><p>Carries deterministic sequences, alarms, physical limits and traceable control commands.</p></article>
+        <article class="card violet"><span class="tag">Protection</span><h3 style="margin-top:1rem">Independent safety system</h3><p>Interlocks, emergency stops, guards, shutdown paths and a documented lifecycle arise from the machine risk assessment. A certified component describes itself, rather than certifying the whole machine.</p></article>
       </div>
-      <div class="narrow callout aqua" style="margin-top:1rem"><p><strong>Custom silicon at any iteration:</strong> simulate or fabricate a sensor, security, control or wild-card accelerator whenever it advances the experiment. Using it in machinery that can harm workers or the environment is a separate engineering and conformity question; the chip itself does not certify the machine.</p></div>
+      <div class="narrow callout aqua" style="margin-top:1rem"><p><strong>Custom silicon at any moment:</strong> a sensor, security, control or wild-card accelerator offers another branch for simulation or fabrication. Machinery that touches workers or the environment brings a wider engineering and conformity question. The chip contributes evidence about itself, rather than certifying the machine around it.</p></div>
     </section>
 
     <section class="section" id="subterranean">
       <div class="container grid-2">
         <div>
           <p class="eyebrow">Subterranean city</p>
-          <h2>Model boldly. Disturb nothing by assumption.</h2>
-          <p>Minjerribah is a sand island with regional and perched aquifers and groundwater-dependent ecosystems. A subterranean settlement is therefore a <strong>scenario layer</strong> unless and until Traditional Owner governance, community purpose, geotechnical evidence, hydrology, ecology, planning and emergency systems create a legitimate physical proposal.</p>
-          <p>A useful digital twin can already compare “do nothing”, distributed surface retrofit, shallow service corridors and speculative deep structures without treating the most dramatic option as the default.</p>
+          <h2>Open the underground as a field of questions.</h2>
+          <p>Minjerribah is a sand island with regional and perched aquifers and groundwater-dependent ecosystems. A <strong>scenario layer</strong> opens exploration without physical disturbance. Any physical proposal enters living relationships with Traditional Owner governance, community purpose, geotechnical evidence, hydrology, ecology, planning and emergency systems.</p>
+          <p>A digital twin places non-intervention, distributed surface retrofit, shallow service corridors, speculative deep structures and new alternatives beside each other. No branch arrives as the default.</p>
         </div>
         <article class="card coral">
           <span class="evidence speculative">Exploration frontier</span> <span class="tag">Open simulation</span>
-          <h3 style="margin-top:1rem">Questions before geometry</h3>
+          <h3 style="margin-top:1rem">Questions that reshape geometry</h3>
           <ul class="plain-list">
             <li>Whose Country, authority, knowledge and long-term benefit?</li>
             <li>Where do water, heat, smoke, waste and rescue routes go?</li>
-            <li>What can be inspected, repaired and safely abandoned?</li>
+            <li>Which forms remain inspectable, repairable and safely reversible?</li>
             <li>What surface alternative solves the same need with less disturbance?</li>
-            <li>Which observations would make the concept stop?</li>
+            <li>Which observations transform or end a concept?</li>
           </ul>
           <p><a href="https://wetlandinfo.detsi.qld.gov.au/wetlands/ecology/aquatic-ecosystems-natural/riverine/freshwater-biogeo/wallum/hydrology.html">Queensland WetlandInfo: sand-island hydrology ↗</a></p>
         </article>
@@ -131,15 +135,15 @@
 
     <section class="section" id="space">
       <div class="container section-head">
-        <div><p class="eyebrow">Island network + space</p><h2>Design the whole network now. Build it in rapid hops.</h2></div>
-        <p class="lede">Architecture, orbital simulations, payload code, ground networks and commercial backhaul can run in parallel. Physical transmissions and launches meet the shared responsibilities of spectrum and orbit.</p>
+        <div><p class="eyebrow">Island network + space</p><h2>Enter the network through any branch.</h2></div>
+        <p class="lede">Architecture, orbital simulations, payload code, ground networks, commercial backhaul and fresh ideas unfold in parallel. Physical transmissions and launches meet the shared responsibilities of spectrum and orbit.</p>
       </div>
       <div class="container timeline">
-        <article class="timeline-item"><span class="evidence build">Working experiment</span> <span class="tag">Hop 1</span><h3 style="margin-top:.7rem">Local mesh</h3><p>Solar-powered field nodes, local servers, open data formats and intermittent synchronisation across sites whose owners and communities choose to host them.</p></article>
-        <article class="timeline-item"><span class="evidence build">Working experiment</span> <span class="tag">Hop 2</span><h3 style="margin-top:.7rem">Existing satellite backhaul</h3><p>Use an available service for remote links. Measure latency, outages, power and data priority while orbital design continues.</p></article>
-        <article class="timeline-item"><span class="evidence research">Research</span> <span class="tag">Hop 3</span><h3 style="margin-top:.7rem">Ground / earth station partnership</h3><p>Work with a university or authorised operator on spectrum, antennas, scheduling, security and delay-tolerant networking.</p></article>
-        <article class="timeline-item"><span class="evidence research">Research</span> <span class="tag">Hop 4</span><h3 style="margin-top:.7rem">Hosted student payload</h3><p>Place one isolated sensor/compute experiment on a partner mission. Radiation-tolerant command and recovery stay separate from experimental AI.</p></article>
-        <article class="timeline-item"><span class="evidence speculative">Exploration frontier</span><h3 style="margin-top:.7rem">Co-operative scientific constellation</h3><p>Design and simulate the constellation now. Physical deployment integrates launch, debris, spectrum, insurance, export, environmental and mission responsibilities through its operating network.</p></article>
+        <article class="timeline-item"><span class="evidence build">Working experiment</span> <span class="tag">Local branch</span><h3 style="margin-top:.7rem">Local mesh</h3><p>Solar-powered field nodes, local servers, open data formats and intermittent synchronisation connect sites whose owners and communities choose to host them.</p></article>
+        <article class="timeline-item"><span class="evidence build">Working experiment</span> <span class="tag">Link branch</span><h3 style="margin-top:.7rem">Existing satellite backhaul</h3><p>An available service links remote places while latency, outages, power and data priority become observations for continuing orbital design.</p></article>
+        <article class="timeline-item"><span class="evidence research">Research</span> <span class="tag">Partnership branch</span><h3 style="margin-top:.7rem">Ground / earth station partnership</h3><p>Universities and recognised operators bring spectrum, antennas, scheduling, security and delay-tolerant networking into a shared experiment.</p></article>
+        <article class="timeline-item"><span class="evidence research">Research</span> <span class="tag">Payload branch</span><h3 style="margin-top:.7rem">Hosted student payload</h3><p>An isolated sensor and compute experiment rides on a partner mission. Radiation-tolerant command and recovery remain distinct from experimental AI.</p></article>
+        <article class="timeline-item"><span class="evidence speculative">Exploration frontier</span><h3 style="margin-top:.7rem">Co-operative scientific constellation</h3><p>Constellation design and simulation begin in the present. Physical deployment integrates launch, debris, spectrum, insurance, export, environmental and mission responsibilities through its operating network.</p></article>
       </div>
       <div class="container button-row">
         <a class="button primary" href="learning.html">Open the draft 200-candidate learning challenge</a>
@@ -157,7 +161,7 @@
   </main>
 
   <footer class="site-footer"><div class="container footer-grid">
-    <p><strong>Aura Direct Hardware</strong><br>Shared intelligence does not erase product-specific safety, medical, industrial, environmental or space obligations.</p>
+    <p><strong>Aura Direct Hardware</strong><br>Shared intelligence meets different physics, laws, relationships and consequences in every creation.</p>
     <div class="footer-links"><a href="sources.html">Sources</a><a href="governance.html">Governance</a><a href="https://github.com/auraofintelligence/aura-direct-hardware">GitHub</a></div>
   </div></footer>
   <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top">↑</button>
