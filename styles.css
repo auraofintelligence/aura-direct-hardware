@@ -702,14 +702,14 @@ tbody tr:hover { background: rgba(105, 226, 206, 0.04); }
   background: var(--aqua);
 }
 
-.loop-diagram {
+.possibility-field {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 0.65rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
   align-items: stretch;
 }
 
-.loop-node {
+.possibility-node {
   position: relative;
   min-height: 10rem;
   display: flex;
@@ -721,24 +721,23 @@ tbody tr:hover { background: rgba(105, 226, 206, 0.04); }
   padding: 1.1rem;
 }
 
-.loop-node:not(:last-child)::after {
-  content: "→";
-  position: absolute;
-  top: 50%;
-  right: -0.75rem;
-  z-index: 2;
-  color: var(--gold);
-  transform: translateY(-50%);
+.possibility-node.wildcard {
+  grid-column: 1 / -1;
+  min-height: 7rem;
+  border-style: dashed;
+  background:
+    radial-gradient(circle at 88% 18%, rgba(252, 194, 89, 0.13), transparent 32%),
+    var(--panel);
 }
 
-.loop-node strong {
+.possibility-node strong {
   color: var(--aqua-soft);
   font-family: Georgia, serif;
   font-size: 1.16rem;
   font-weight: 500;
 }
 
-.loop-node span {
+.possibility-node span {
   color: var(--muted);
   font-size: 0.83rem;
 }
@@ -1051,8 +1050,7 @@ details > div {
   .js .site-nav.open { display: flex; }
   .site-nav a { padding: 0.7rem 0.8rem; }
   .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .loop-diagram { grid-template-columns: 1fr 1fr; }
-  .loop-node:not(:last-child)::after { display: none; }
+  .possibility-field { grid-template-columns: 1fr 1fr; }
 }
 
 @media (max-width: 50rem) {
@@ -1085,7 +1083,7 @@ details > div {
   .grid-2,
   .grid-4,
   .split-band,
-  .loop-diagram,
+  .possibility-field,
   .page-nav { grid-template-columns: 1fr; }
   .brief-template { grid-template-columns: 1fr; }
   .track { min-height: auto; }
