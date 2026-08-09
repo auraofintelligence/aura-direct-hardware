@@ -23,10 +23,10 @@
     <header class="page-hero">
       <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Overview</a><span aria-hidden="true">/</span><span aria-current="page">Silicon</span></nav>
-        <p class="eyebrow">Reference chips, not recipes</p>
+        <p class="eyebrow">Reference chips, open possibility</p>
         <h1>From A12 to an Aura chip.</h1>
-        <p class="lede">The honest route passes through software ownership, measurement, FPGA prototypes and mature-node companion silicon before any clean-sheet flagship SoC.</p>
-        <div class="page-meta"><span>Evidence review: 9 August 2026</span><span>Primary sources prioritised</span><span>Costs in US dollars unless marked</span></div>
+        <p class="lede">There is no single authorised route. Self-sovereign people can simulate, modify current hardware, explore FPGA, join a mature-node shuttle, design chiplets or pursue an advanced SoC—and change direction as they acquire information and their needs evolve.</p>
+        <div class="page-meta"><span>Evidence review: 9 August 2026</span><span>Primary sources prioritised</span><span>All displayed costs in Australian dollars</span></div>
       </div>
     </header>
 
@@ -93,34 +93,34 @@
         <p class="lede">Neither one is a finished Aura chip. A usable SoC still needs verified cores, memory, interconnect, security, debug, analogue blocks, interfaces, package, software, test and manufacturing.</p>
       </div>
       <div class="container grid-3">
-        <article class="card"><span class="evidence build">Build now</span> <span class="tag">Practical first</span><h3 style="margin-top: 1rem">Buy an Arm module</h3><p>Use a qualified Snapdragon, NXP, NVIDIA, AMD or other Arm-based module. Own Aura’s software and board around it.</p><p><a href="https://www.arm.com/products/licensing">How Arm licensing works ↗</a></p></article>
-        <article class="card gold"><span class="evidence research">Research</span> <span class="tag">Later licence</span><h3 style="margin-top: 1rem">License Arm building blocks</h3><p>Cortex, Ethos, Mali, CoreLink and security IP can shorten a future design. Apple-style custom CPU cores require a much deeper architecture licence and engineering team.</p><p><a href="https://www.arm.com/products/flexible-access">Arm Flexible Access ↗</a></p></article>
+        <article class="card"><span class="evidence build">Working experiment</span> <span class="tag">Available route</span><h3 style="margin-top: 1rem">Use an Arm module when it helps</h3><p>Choose a Snapdragon, NXP, NVIDIA, AMD or other Arm-based module when it serves the experiment. Own, alter and replace Aura’s software and surrounding board.</p><p><a href="https://www.arm.com/products/licensing">How Arm licensing works ↗</a></p></article>
+        <article class="card gold"><span class="evidence research">Research</span> <span class="tag">Arm design route</span><h3 style="margin-top: 1rem">License Arm building blocks</h3><p>Cortex, Ethos, Mali, CoreLink and security IP are one available design vocabulary. Apple-style custom CPU cores use a deeper architecture licence and larger engineering effort.</p><p><a href="https://www.arm.com/products/flexible-access">Arm Flexible Access ↗</a></p></article>
         <article class="card violet"><span class="evidence research">Research</span> <span class="tag">Open path</span><h3 style="margin-top: 1rem">Build on RISC‑V</h3><p>The instruction-set architecture is open and royalty-free. Specific core implementations, peripherals and physical IP may still be open, restricted or commercial—check each licence.</p><p><a href="https://riscv.org/about/">RISC‑V International ↗</a><br><a href="https://openroad.readthedocs.io/en/latest/">OpenROAD register-transfer level to chip-layout flow ↗</a></p></article>
       </div>
     </section>
 
     <section class="section" id="ladder">
       <div class="container section-head">
-        <div><p class="eyebrow">The build ladder</p><h2>Five gates, in order.</h2></div>
-        <p>Each gate can run while the larger digital twin continues. Physical commitment moves forward only when evidence from the previous gate closes the major unknowns.</p>
+        <div><p class="eyebrow">Choose your own silicon route</p><h2>Five simultaneous experiment branches.</h2></div>
+        <p>Pick any card, combine several, revisit an old idea or invent another. The people doing the work choose as they acquire information and their needs evolve.</p>
       </div>
-      <div class="container timeline">
-        <article class="timeline-item"><span class="tag">Gate 0</span><h3 style="margin-top: .7rem">Measure on existing silicon</h3><p>Run representative Aura models and sensor flows on off-the-shelf Arm SoCs. Publish repeatable latency, memory, energy, temperature and privacy results.</p></article>
-        <article class="timeline-item"><span class="tag">Gate 1</span><h3 style="margin-top: .7rem">Own the product around the SoC</h3><p>Design the carrier board, power system, sensor interfaces, secure updates, local storage and human controls. Keep Wi‑Fi, Bluetooth and cellular in qualified modules.</p></article>
-        <article class="timeline-item"><span class="tag">Gate 2</span><h3 style="margin-top: .7rem">Move bottlenecks into FPGA</h3><p>Prototype deterministic sensor fusion, image pre-processing or local inference acceleration. Compare against the software baseline; keep only measurable wins.</p></article>
-        <article class="timeline-item"><span class="tag">Gate 3</span><h3 style="margin-top: .7rem">Tape out a mature-node companion ASIC</h3><p>Use a multi-project-wafer (MPW) shuttle for one bounded job such as always-on sensing, cryptographic identity or a deterministic motor/sensor interface. It supports the main processor; it does not replace it.</p></article>
-        <article class="timeline-item"><span class="tag">Gate 4</span><h3 style="margin-top: .7rem">Consider a product-specific SoC</h3><p>Proceed only when frozen workloads, product volume, lifetime support and per-unit savings justify the non-recurring engineering, certification, yield and respin risks.</p></article>
+      <div class="container grid-3">
+        <article class="card"><span class="tag">Use what exists</span><h3 style="margin-top: .7rem">Explore on existing silicon</h3><p>Run any Aura model or sensor flow on available hardware. Publish measurements when comparison helps; keep private experiments private when that is the builder’s choice.</p></article>
+        <article class="card coral"><span class="tag">Clean sheet</span><h3 style="margin-top: .7rem">Build a complete SoC</h3><p>Choose a mature or advanced node, licensed or open cores, chiplets or a clean sheet. Scale is one reason to do it; sovereignty, resilience, curiosity and discovery are others.</p></article>
+        <article class="card violet"><span class="tag">Reconfigurable</span><h3 style="margin-top: .7rem">Rewire an FPGA</h3><p>Invent sensor fusion, image processing, inference, new processor ideas or something nobody has named yet. Compare with software—or explore simply because the architecture is interesting.</p></article>
+        <article class="card gold"><span class="tag">Fabrication</span><h3 style="margin-top: .7rem">Fabricate a small-batch ASIC</h3><p>Use an MPW shuttle or another accessible foundry route for one block, many blocks or a strange new architecture. A batch can exist to learn, teach, test physics, make art or seed a product.</p></article>
+        <article class="card"><span class="tag">Physical system</span><h3 style="margin-top: .7rem">Own boards and interfaces</h3><p>Design carrier boards, power, sensors, radios, local storage and controls. Mix open, salvaged, commercial and home-built modules to suit the question.</p></article>
       </div>
     </section>
 
     <section class="section">
       <div class="container section-head">
-        <div><p class="eyebrow">From idea to package</p><h2>Eighteen accountable steps.</h2></div>
-        <p class="lede">AI can explore and optimise parts of this chain. It cannot grant licences, invent a valid PDK, sign off safety, guarantee yield or replace accountable engineers.</p>
+        <div><p class="eyebrow">Once a team chooses tape-out</p><h2>Fabrication has physical dependencies.</h2></div>
+        <p class="lede">This sequence describes how a chosen design becomes working silicon; it is engineering dependency, not social permission. AI can explore and optimise the chain while people choose the architecture and accept the consequences of each experiment.</p>
       </div>
       <div class="container grid-2">
         <ol class="step-list">
-          <li>Freeze requirements, safety boundaries and measured workloads.</li>
+          <li>Choose and version the requirements for this particular tape-out.</li>
           <li>Partition CPU, NPU, DSP, FPGA, MCU and fixed logic.</li>
           <li>Select the foundry, process, package, PDK and design partner.</li>
           <li>License every hardware and software IP block.</li>
@@ -138,8 +138,8 @@
           <li>Convert the design into computationally corrected mask data.</li>
           <li>Fabricate wafers and characterise process and yield.</li>
           <li>Probe, package, final-test, burn-in and qualify reliability.</li>
-          <li>Provision keys; validate boards, firmware and certifications.</li>
-          <li>Pilot production, learn yield and responsibly ramp volume.</li>
+          <li>Provision keys; validate boards and firmware; complete any certification needed for the intended use.</li>
+          <li>Fabricate one, ten or thousands; learn from yield and decide what to change next.</li>
         </ol>
       </div>
     </section>
@@ -148,17 +148,17 @@
       <div class="container grid-2">
         <div>
           <p class="eyebrow">Scale reality</p>
-          <h2>7 nm is a programme, not a prototype budget.</h2>
-          <p>A 2023 SIA/BCG industry model estimated total design cost at about <strong>US$29 million for 65 nm</strong>, <strong>US$51 million for 28 nm</strong>, <strong>US$298 million for 7 nm</strong>, <strong>US$542 million for 5 nm</strong> and <strong>more than US$1 billion for 3 nm</strong>.</p>
-          <p class="muted">Those are broad industry estimates—not a quote, mask-set price or forecast for Aura. A tightly bounded mature-node MPW prototype can be vastly cheaper, but it is not a shortcut to flagship phone silicon.</p>
-          <p><a href="https://www.semiconductors.org/wp-content/uploads/2024/01/SIA-Design-Slides-June-2023.pdf">SIA/BCG design-cost model, page 11 (PDF) ↗</a></p>
+          <h2>Advanced nodes cost a lot. That is information, not permission.</h2>
+          <p>A 2023 SIA/BCG industry model, converted at the Reserve Bank of Australia’s 7 August 2026 reference rate, gives total design costs of about <strong>AUD 41 million for 65 nm</strong>, <strong>AUD 73 million for 28 nm</strong>, <strong>AUD 424 million for 7 nm</strong>, <strong>AUD 771 million for 5 nm</strong> and <strong>more than AUD 1.42 billion for 3 nm</strong>.</p>
+          <p class="muted">Those are broad converted industry estimates—not a quote, mask-set price, inflation adjustment or forecast for Aura. Conversion formula: AUD = reported foreign-currency amount ÷ 0.7029, using the RBA reference rate for 7 August 2026. A mature-node MPW prototype can be vastly cheaper. Builders remain free to choose an expensive or unconventional route when the learning, sovereignty or discovery is worth more to them than commercial efficiency.</p>
+          <p><a href="https://www.semiconductors.org/wp-content/uploads/2024/01/SIA-Design-Slides-June-2023.pdf">SIA/BCG design-cost model, page 11 (PDF) ↗</a> · <a href="https://www.rba.gov.au/statistics/frequency/exchange-rates.html">RBA conversion reference ↗</a></p>
         </div>
         <article class="card gold">
-          <p class="kicker">Commercial test</p>
-          <h3>When would custom silicon earn its place?</h3>
+          <p class="kicker">Decision information</p>
+          <h3>What trade-offs does this batch carry?</h3>
           <p><code>break-even units = total custom-silicon NRE ÷ per-unit saving</code></p>
-          <p>Then add yield loss, packaging, inventory, respins, certification, lifetime software support and financing risk.</p>
-          <div class="callout aqua"><p><strong>Open research can start cheaply.</strong> Open PDKs, Tiny Tapeout and MPW shuttles are valuable for learning on mature nodes. They do not make a production 7 nm device cheap or simple.</p></div>
+          <p>Use that equation when commercial scale matters, then add yield, packaging, respins and support. It is one lens—not a vote on whether the idea deserves to exist.</p>
+          <div class="callout aqua"><p><strong>Open fabrication can start small.</strong> Open PDKs, Tiny Tapeout and MPW shuttles let people learn by making real silicon. A first batch may teach, challenge an architecture, build local capability, create art or begin a product.</p></div>
         </article>
       </div>
       <div class="narrow">

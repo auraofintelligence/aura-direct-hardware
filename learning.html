@@ -73,16 +73,16 @@
 
     <section class="section" id="hops">
       <div class="container section-head">
-        <div><p class="eyebrow">Rapid learning hops</p><h2>Flight ambition, bench-scale commitment.</h2></div>
-        <p>Every hop produces evidence that can change the next design. A team may stop, fork or repeat a hop. “Failed” measurements are useful when the method and result are preserved.</p>
+        <div><p class="eyebrow">Parallel learning branches</p><h2>Flight ambition. Rapid iteration from simulation to silicon.</h2></div>
+        <p>Choose any branch, run several in parallel, invent another, stop, fork or repeat. Every observation can change the direction as people acquire information and their needs evolve.</p>
       </div>
-      <div class="container timeline">
-        <article class="timeline-item"><span class="evidence build">Build now</span> <span class="tag">Hop 0</span><h3 style="margin-top:.7rem">Digital mission card</h3><p>Model the target environment, choose one scientific question and publish the assumptions. Run the same simulated dataset through competing algorithms.</p></article>
-        <article class="timeline-item"><span class="evidence build">Build now</span> <span class="tag">Hop 1</span><h3 style="margin-top:.7rem">Bench sensor</h3><p>Connect a real magnetometer, camera, spectrometer, radiation detector or environmental sensor to a small microcontroller (MCU). Calibrate it and log raw data in an open format.</p></article>
-        <article class="timeline-item"><span class="evidence build">Build now</span> <span class="tag">Hop 2</span><h3 style="margin-top:.7rem">Earth analogue</h3><p>Test heat, cold, vacuum, vibration, radio loss or intermittent power at a university or qualified partner. A balloon, field station or terrestrial mesh can teach communications before orbit.</p></article>
-        <article class="timeline-item"><span class="evidence research">Research</span> <span class="tag">Hop 3</span><h3 style="margin-top:.7rem">Hosted or university flight</h3><p>Fly a bounded experimental payload with a university CubeSat, hosted payload or other licensed programme. The host retains command, safety and spectrum authority.</p></article>
-        <article class="timeline-item"><span class="evidence research">Research</span> <span class="tag">Hop 4</span><h3 style="margin-top:.7rem">Resilient hybrid computer</h3><p>Use a radiation-tolerant MCU for command, reset and recovery. Isolate a higher-performance commercial off-the-shelf (COTS) Arm/FPGA device as a replaceable experiment, with watchdogs, error-correcting code (ECC), current limiting and safe modes.</p></article>
-        <article class="timeline-item"><span class="evidence speculative">Long horizon</span> <span class="tag">Hop 5</span><h3 style="margin-top:.7rem">Mission-specific companion chip</h3><p>Only a stable, repeated workload graduates to mature-node custom silicon. Leading-edge geometry is optional; radiation evidence, simplicity and recoverability matter more.</p></article>
+      <div class="container grid-3">
+        <article class="card"><span class="evidence build">Working experiment</span><h3 style="margin-top:.7rem">Digital mission card</h3><p>Model the target environment, choose any scientific question and share the assumptions if the team wants others to reproduce or fork it. Run the same simulated dataset through competing algorithms.</p></article>
+        <article class="card gold"><span class="evidence build">Working experiment</span><h3 style="margin-top:.7rem">Bench sensor</h3><p>Connect a real magnetometer, camera, spectrometer, radiation detector or environmental sensor to a small microcontroller (MCU). Calibrate it and log raw data in an open format when comparison matters.</p></article>
+        <article class="card violet"><span class="evidence build">Working experiment</span><h3 style="margin-top:.7rem">Earth analogue</h3><p>Test heat, cold, vacuum, vibration, radio loss or intermittent power with whatever safe equipment a team controls; add university or specialist facilities when their equipment is useful.</p></article>
+        <article class="card coral"><span class="evidence research">Research</span><h3 style="margin-top:.7rem">Hosted or university flight</h3><p>Fly a bounded experimental payload with a university CubeSat, hosted payload or other licensed programme. The host retains command, safety and spectrum authority.</p></article>
+        <article class="card"><span class="evidence research">Research</span><h3 style="margin-top:.7rem">Resilient hybrid computer</h3><p>Use a radiation-tolerant MCU for command, reset and recovery. Isolate a higher-performance commercial off-the-shelf (COTS) Arm/FPGA device as a replaceable experiment, with watchdogs, error-correcting code (ECC), current limiting and safe modes.</p></article>
+        <article class="card gold"><span class="evidence build">Working experiment</span><h3 style="margin-top:.7rem">Small-batch silicon experiments</h3><p>Student teams can model any architecture immediately and send small designs through open-PDK, Tiny Tapeout or MPW routes whenever useful. Accessible fabrication commonly uses mature nodes; leading-edge and flight-qualified silicon remain separate experiments, not higher permission levels.</p></article>
       </div>
     </section>
 
@@ -104,7 +104,7 @@
             <li>Power domains can be isolated and restarted after a fault.</li>
             <li>Checksums, ECC, scrubbing and duplicated observations detect or correct defined fault classes—not every possible corruption.</li>
             <li>Mission- and part-specific testing covers total ionising dose, displacement damage and single-event effects.</li>
-            <li>AI never becomes the sole flight-safety authority.</li>
+            <li>AI may run freely in simulations and isolated payload experiments; operational flight recovery remains independently controllable.</li>
           </ul>
           <p><a href="https://techport.nasa.gov/projects/90133">NASA: resilient affordable CubeSat processor concept ↗</a><br><a href="https://www.microchip.com/en-us/about/news-releases/products/microchip-announces-the-expansion-of-its-radiation-hardened-arm">Microchip SAMRH71 radiation-hardened Arm MCU ↗</a></p>
         </article>
@@ -114,11 +114,11 @@
     <section class="section" id="space-weather">
       <div class="container section-head">
         <div><p class="eyebrow">First shared observatory</p><h2>A space-weather learning hub.</h2></div>
-        <div><p class="lede">Before a Solar System swarm, teams can fuse existing public feeds with small local sensors and digital twins.</p><p>The supplied notes already sketch magnetometers, energetic-particle detectors, solar-wind plasma measurements, imaging and spectroscopy; event rules; data provenance; XR views; and delay-tolerant storage. That is a strong curriculum when each claim is classified and every alert has an accountable source.</p></div>
+        <div><p class="lede">Alongside Solar System swarm design, teams can fuse existing public feeds with small local sensors and digital twins.</p><p>The supplied notes already sketch magnetometers, energetic-particle detectors, solar-wind plasma measurements, imaging and spectroscopy; event rules; data provenance; XR views; and delay-tolerant storage. That is a strong curriculum when each claim is classified and every alert has an accountable source.</p></div>
       </div>
       <div class="container grid-3">
         <article class="card"><span class="evidence proven">Established evidence</span> <span class="tag">Known science</span><h3 style="margin-top:1rem">Observe</h3><p>Ingest solar images, solar-wind conditions, magnetic fields, particle fluxes, ionospheric measurements and local instrument health.</p></article>
-        <article class="card gold"><span class="evidence build">Build now</span> <span class="tag">Student system</span><h3 style="margin-top:1rem">Compare</h3><p>Run baseline forecasts beside student models. Preserve inputs, software version, uncertainty, output and later observation.</p></article>
+        <article class="card gold"><span class="evidence build">Working experiment</span> <span class="tag">Student system</span><h3 style="margin-top:1rem">Compare</h3><p>Run baseline forecasts beside student models. Preserve inputs, software version, uncertainty, output and later observation.</p></article>
         <article class="card violet"><span class="evidence research">Research</span> <span class="tag">Open debate</span><h3 style="margin-top:1rem">Challenge</h3><p>Let alternative hypotheses compete on the same data. A beautiful visualisation cannot substitute for predictive accuracy.</p></article>
       </div>
       <div class="container callout" style="margin-top:1rem">
