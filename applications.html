@@ -45,14 +45,14 @@
     <section class="section" id="xr">
       <div class="container section-head">
         <div><p class="eyebrow">XR wearables</p><h2>Raven is Linux-based. Its core is not open source.</h2></div>
-        <div><p class="lede">Raven Prism is a useful direct-on-glasses prototype target because Raven describes a Linux foundation, 64-bit Arm compute, local apps/models and third-party hooks.</p><p>But the public <code>raven-framework</code> licence explicitly says it is source-available and <strong>not open source</strong>; it grants no general right to use, modify or distribute the framework without permission. Raven’s starter project uses MIT, but that does not open RavenOS, the core framework or hardware design.</p></div>
+        <div><p class="lede">Raven Prism is a useful direct-on-glasses prototype platform because Raven describes a Linux foundation, 64-bit Arm compute, local apps/models and third-party hooks.</p><p>But the public <code>raven-framework</code> licence explicitly says it is source-available and <strong>not open source</strong>; it grants no general right to use, modify or distribute the framework without permission. Raven’s starter project uses MIT, but that does not open RavenOS, the core framework or hardware design.</p></div>
       </div>
         <div class="container table-wrap">
           <table>
           <caption>Current smart-glasses development paths and their openness boundaries</caption>
           <thead><tr><th>Path</th><th>What is promising</th><th>What is actually open</th><th>Aura role</th></tr></thead>
           <tbody>
-            <tr><td><strong>Raven Prism</strong></td><td>Linux underneath, Arm, local applications/models, privacy-oriented physical controls.</td><td>Starter app: MIT. Core framework: source-available proprietary. RavenOS/hardware design files not publicly open.</td><td>Benchmark and integration target; negotiate rights before depending on the core.</td></tr>
+            <tr><td><strong>Raven Prism</strong></td><td>Linux underneath, Arm, local applications/models, privacy-oriented physical controls.</td><td>Starter app: MIT. Core framework: source-available proprietary. RavenOS/hardware design files not publicly open.</td><td>Benchmark and integration reference; negotiate rights before depending on the core.</td></tr>
             <tr><td><strong>MentraOS + Mentra hardware</strong></td><td>Cross-compatible smart-glasses application stack; open hardware repository.</td><td>Public repositories identify MIT licensing for the OS and open-glasses work.</td><td>Strong open development path, with phone/runtime architecture constraints measured honestly.</td></tr>
             <tr><td><strong>Brilliant Labs</strong></td><td>Developer-facing glasses and public hardware/software repositories.</td><td>Licence varies by repository; check the exact Frame/Halo component before reuse.</td><td>Open-design comparator and possible field prototype platform.</td></tr>
             <tr><td><strong>Snapdragon AR platform</strong></td><td>Purpose-built low-power vision/AI and distributed glasses-plus-host architectures.</td><td>Commercial platform and SDK; not open silicon.</td><td>Performance and productisation reference when an open board cannot meet power/thermal needs.</td></tr>
