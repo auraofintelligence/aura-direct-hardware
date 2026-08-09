@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A source-led map from Apple A12 and its peers to realistic Arm, RISC-V, FPGA and custom-silicon pathways for Aura.">
+  <meta name="theme-color" content="#031817">
+  <title>Silicon pathway — Aura Direct Hardware</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the work</a>
+  <header class="site-header"><div class="header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">A</span><span>Aura Direct Hardware</span></a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Explore all pages">Explore</button>
+    <nav class="site-nav" id="site-nav" data-site-nav aria-label="Main navigation">
+      <a href="index.html">Overview</a><a href="silicon.html" aria-current="page">Silicon</a><a href="harness.html">Harness</a><a href="learning.html">Learning</a><a href="applications.html">Applications</a><a href="commons.html">Commons</a><a href="place.html">Place</a><a href="governance.html">Governance</a><a href="sources.html">Sources</a>
+    </nav>
+  </div></header>
+
+  <main id="main">
+    <header class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Overview</a><span aria-hidden="true">/</span><span aria-current="page">Silicon</span></nav>
+        <p class="eyebrow">Reference chips, not recipes</p>
+        <h1>From A12 to an Aura chip.</h1>
+        <p class="lede">The honest route passes through software ownership, measurement, FPGA prototypes and mature-node companion silicon before any clean-sheet flagship SoC.</p>
+        <div class="page-meta"><span>Evidence review: 9 August 2026</span><span>Primary sources prioritised</span><span>Costs in US dollars unless marked</span></div>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container grid-2">
+        <article class="card gold">
+          <p class="kicker">The short answer</p>
+          <h2 style="font-size: clamp(2rem, 4vw, 3rem)">How many process steps?</h2>
+          <p><strong>Not seven.</strong> “7 nm” names a process generation. Modern node names are performance, density and design-rule labels, not a single measured transistor dimension.</p>
+          <p>Intel says an advanced wafer undergoes <strong>thousands of processing steps</strong>. Its manufacturing guide says making all chip layers can require <strong>more than 50 masks</strong>. ASML describes hundreds of manufacturing operations and repeated lithography cycles.</p>
+          <p class="muted">The exact A12, Snapdragon, Dimensity and Kirin mask counts and recipes are commercial secrets. A defensible public answer stops at the foundry’s published process family.</p>
+          <p><a href="https://newsroom.intel.com/tech101/how-silicon-die-become-chip-packages">Intel: thousands of wafer steps ↗</a><br><a href="https://download.intel.com/newsroom/2023/tech101/manufacturing-101-what-are-semiconductors/what-are-semiconductors.pdf">Intel: more than 50 masks (PDF) ↗</a><br><a href="https://www.asml.com/en/technology/all-about-microchips/how-microchips-are-made">ASML: how chips are made ↗</a></p>
+        </article>
+        <div>
+          <p class="eyebrow">Three different counts</p>
+          <div class="timeline">
+            <article class="timeline-item"><span class="tag">Node</span><h3 style="margin-top: .7rem">7 nm, 5 nm, 3 nm, 2 nm</h3><p class="muted">A foundry generation. Smaller labels usually signal higher density or efficiency, but labels are not directly comparable between foundries.</p></article>
+            <article class="timeline-item"><span class="tag">Masks</span><h3 style="margin-top: .7rem">Patterned layers</h3><p class="muted">Reticles transfer different device and interconnect patterns. Multiple patterning and EUV choices change the total.</p></article>
+            <article class="timeline-item"><span class="tag">Operations</span><h3 style="margin-top: .7rem">Thousands of fab steps</h3><p class="muted">Deposition, coating, exposure, etch, implantation, cleaning, polishing, inspection and metrology recur across the wafer flow.</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="landscape">
+      <div class="container section-head">
+        <div><p class="eyebrow">Who is at that level?</p><h2>The mobile SoC field.</h2></div>
+        <div><p class="lede">Nominal node is only one column. CPU architecture, NPU, GPU, modem, memory, packaging, software, power and volume make a real product.</p><p>Use the buttons to separate the A12-era cohort from the current leading cohort. “Current” means publicly launched by 9 August 2026; it does not mean every device is readily available in Australia.</p></div>
+      </div>
+      <div class="container">
+        <div class="filter-bar" aria-label="Filter chip table">
+          <button class="filter-button" type="button" data-chip-filter="all" aria-pressed="true">All</button>
+          <button class="filter-button" type="button" data-chip-filter="a12-era" aria-pressed="false">A12 era</button>
+          <button class="filter-button" type="button" data-chip-filter="current" aria-pressed="false">Current leading</button>
+          <button class="filter-button" type="button" data-chip-filter="opaque" aria-pressed="false">Node not officially stated</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <caption>Selected A12-era and current mobile system-on-chip reference points</caption>
+            <thead><tr><th>Designer / chip</th><th>Launch</th><th>Published process</th><th>Position</th><th>What the comparison really says</th></tr></thead>
+            <tbody>
+              <tr data-chip-era="a12-era"><td><strong>Apple A12 Bionic</strong></td><td>2018</td><td>7 nm; 6.9B transistors</td><td>Flagship phone</td><td>Apple’s reference point: custom CPU/GPU plus an eight-core Neural Engine. Closed Apple IP.</td></tr>
+              <tr data-chip-era="a12-era"><td><strong>Huawei HiSilicon Kirin 980</strong></td><td>2018</td><td>TSMC 7 nm; 6.9B</td><td>Flagship phone</td><td>The closest nominal A12-era peer: same published node and transistor count, different architecture and ecosystem.</td></tr>
+              <tr data-chip-era="a12-era"><td><strong>Qualcomm Snapdragon 855</strong></td><td>2018 announcement / 2019 devices</td><td>7 nm</td><td>Flagship phone</td><td>A commercial platform supplied to device makers; its register-transfer-level design and modem IP remain closed.</td></tr>
+              <tr data-chip-era="a12-era"><td><strong>Samsung Exynos 9825</strong></td><td>2019</td><td>7 nm EUV</td><td>Flagship phone</td><td>Samsung combines silicon design and foundry capability; device use has largely been internal.</td></tr>
+              <tr data-chip-era="a12-era"><td><strong>MediaTek Dimensity 1000</strong></td><td>2019</td><td>7 nm</td><td>Flagship 5G phone</td><td>MediaTek became a full flagship competitor after the A12’s launch year.</td></tr>
+              <tr data-chip-era="current"><td><strong>Apple A19 / A19 Pro</strong></td><td>2025</td><td>Third-generation 3 nm</td><td>Flagship phone</td><td>Leading vertically integrated reference; still not a licensable Aura design.</td></tr>
+              <tr data-chip-era="current"><td><strong>Qualcomm Snapdragon 8 Elite Gen 5</strong></td><td>2025</td><td>3 nm</td><td>Flagship Android</td><td>Custom Oryon CPU and a broad modem/XR ecosystem make Qualcomm a practical platform partner before custom silicon.</td></tr>
+              <tr data-chip-era="current"><td><strong>MediaTek Dimensity 9500</strong></td><td>2025</td><td>TSMC N3P</td><td>Flagship Android</td><td>A leading 3 nm-class alternative with CPU, GPU, NPU, imaging and modem integration.</td></tr>
+              <tr data-chip-era="current"><td><strong>Samsung Exynos 2600</strong></td><td>2026</td><td>Samsung 2 nm GAA</td><td>Flagship phone</td><td>A different foundry label and transistor architecture; “2 nm” alone does not prove it beats every 3 nm product.</td></tr>
+              <tr data-chip-era="current"><td><strong>Xiaomi XRING O1</strong></td><td>2025</td><td>3 nm; 19B transistors</td><td>Flagship phone / tablet</td><td>Shows another device company entering clean-sheet mobile SoC design—with major capital and supply-chain support.</td></tr>
+              <tr data-chip-era="current opaque"><td><strong>Huawei HiSilicon Kirin 9030</strong></td><td>2025, reported</td><td>Not published in an official source identified in this review</td><td>Reported flagship phone</td><td>Third-party reporting only in this register; node and detailed capability are not treated as verified Huawei facts.</td></tr>
+              <tr data-chip-era="current opaque"><td><strong>Google Tensor G5</strong></td><td>2025</td><td>Not published on Google’s product pages</td><td>Flagship phone</td><td>Google optimises for its own AI and camera experience; that workload-specific thinking is more useful than copying a benchmark.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="muted" style="margin-top: 1rem">Adjacent leaders include NVIDIA in high-power AI/robotics modules, AMD and Intel in CPUs/FPGAs/edge compute, and NXP, Renesas, STMicroelectronics, Texas Instruments and Microchip in industrial, automotive, safety and long-life embedded systems. They are highly capable, but not direct flagship-phone equivalents.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container section-head">
+        <div><p class="eyebrow">Architecture choice</p><h2>Arm is a licence. RISC‑V is an open instruction set.</h2></div>
+        <p class="lede">Neither one is a finished Aura chip. A usable SoC still needs verified cores, memory, interconnect, security, debug, analogue blocks, interfaces, package, software, test and manufacturing.</p>
+      </div>
+      <div class="container grid-3">
+        <article class="card"><span class="evidence build">Build now</span> <span class="tag">Practical first</span><h3 style="margin-top: 1rem">Buy an Arm module</h3><p>Use a qualified Snapdragon, NXP, NVIDIA, AMD or other Arm-based module. Own Aura’s software and board around it.</p><p><a href="https://www.arm.com/products/licensing">How Arm licensing works ↗</a></p></article>
+        <article class="card gold"><span class="evidence research">Research</span> <span class="tag">Later licence</span><h3 style="margin-top: 1rem">License Arm building blocks</h3><p>Cortex, Ethos, Mali, CoreLink and security IP can shorten a future design. Apple-style custom CPU cores require a much deeper architecture licence and engineering team.</p><p><a href="https://www.arm.com/products/flexible-access">Arm Flexible Access ↗</a></p></article>
+        <article class="card violet"><span class="evidence research">Research</span> <span class="tag">Open path</span><h3 style="margin-top: 1rem">Build on RISC‑V</h3><p>The instruction-set architecture is open and royalty-free. Specific core implementations, peripherals and physical IP may still be open, restricted or commercial—check each licence.</p><p><a href="https://riscv.org/about/">RISC‑V International ↗</a><br><a href="https://openroad.readthedocs.io/en/latest/">OpenROAD register-transfer level to chip-layout flow ↗</a></p></article>
+      </div>
+    </section>
+
+    <section class="section" id="ladder">
+      <div class="container section-head">
+        <div><p class="eyebrow">The build ladder</p><h2>Five gates, in order.</h2></div>
+        <p>Each gate can run while the larger digital twin continues. Physical commitment moves forward only when evidence from the previous gate closes the major unknowns.</p>
+      </div>
+      <div class="container timeline">
+        <article class="timeline-item"><span class="tag">Gate 0</span><h3 style="margin-top: .7rem">Measure on existing silicon</h3><p>Run representative Aura models and sensor flows on off-the-shelf Arm SoCs. Publish repeatable latency, memory, energy, temperature and privacy results.</p></article>
+        <article class="timeline-item"><span class="tag">Gate 1</span><h3 style="margin-top: .7rem">Own the product around the SoC</h3><p>Design the carrier board, power system, sensor interfaces, secure updates, local storage and human controls. Keep Wi‑Fi, Bluetooth and cellular in qualified modules.</p></article>
+        <article class="timeline-item"><span class="tag">Gate 2</span><h3 style="margin-top: .7rem">Move bottlenecks into FPGA</h3><p>Prototype deterministic sensor fusion, image pre-processing or local inference acceleration. Compare against the software baseline; keep only measurable wins.</p></article>
+        <article class="timeline-item"><span class="tag">Gate 3</span><h3 style="margin-top: .7rem">Tape out a mature-node companion ASIC</h3><p>Use a multi-project-wafer (MPW) shuttle for one bounded job such as always-on sensing, cryptographic identity or a deterministic motor/sensor interface. It supports the main processor; it does not replace it.</p></article>
+        <article class="timeline-item"><span class="tag">Gate 4</span><h3 style="margin-top: .7rem">Consider a product-specific SoC</h3><p>Proceed only when frozen workloads, product volume, lifetime support and per-unit savings justify the non-recurring engineering, certification, yield and respin risks.</p></article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container section-head">
+        <div><p class="eyebrow">From idea to package</p><h2>Eighteen accountable steps.</h2></div>
+        <p class="lede">AI can explore and optimise parts of this chain. It cannot grant licences, invent a valid PDK, sign off safety, guarantee yield or replace accountable engineers.</p>
+      </div>
+      <div class="container grid-2">
+        <ol class="step-list">
+          <li>Freeze requirements, safety boundaries and measured workloads.</li>
+          <li>Partition CPU, NPU, DSP, FPGA, MCU and fixed logic.</li>
+          <li>Select the foundry, process, package, PDK and design partner.</li>
+          <li>License every hardware and software IP block.</li>
+          <li>Build executable reference models and the software stack.</li>
+          <li>Write and integrate digital and analogue/mixed-signal design.</li>
+          <li>Close simulation, formal verification, emulation and coverage.</li>
+          <li>Prototype the risky logic on FPGA.</li>
+          <li>Synthesise, insert design-for-test and check equivalence.</li>
+        </ol>
+        <ol class="step-list" start="10" style="counter-reset: step 9">
+          <li>Floorplan, place, build the clock tree and route.</li>
+          <li>Close timing, power, integrity, IR drop and thermal constraints.</li>
+          <li>Complete DRC, LVS and foundry sign-off.</li>
+          <li>Deliver signed-off GDSII/OASIS: tape-out.</li>
+          <li>Convert the design into computationally corrected mask data.</li>
+          <li>Fabricate wafers and characterise process and yield.</li>
+          <li>Probe, package, final-test, burn-in and qualify reliability.</li>
+          <li>Provision keys; validate boards, firmware and certifications.</li>
+          <li>Pilot production, learn yield and responsibly ramp volume.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="cost">
+      <div class="container grid-2">
+        <div>
+          <p class="eyebrow">Scale reality</p>
+          <h2>7 nm is a programme, not a prototype budget.</h2>
+          <p>A 2023 SIA/BCG industry model estimated total design cost at about <strong>US$29 million for 65 nm</strong>, <strong>US$51 million for 28 nm</strong>, <strong>US$298 million for 7 nm</strong>, <strong>US$542 million for 5 nm</strong> and <strong>more than US$1 billion for 3 nm</strong>.</p>
+          <p class="muted">Those are broad industry estimates—not a quote, mask-set price or forecast for Aura. A tightly bounded mature-node MPW prototype can be vastly cheaper, but it is not a shortcut to flagship phone silicon.</p>
+          <p><a href="https://www.semiconductors.org/wp-content/uploads/2024/01/SIA-Design-Slides-June-2023.pdf">SIA/BCG design-cost model, page 11 (PDF) ↗</a></p>
+        </div>
+        <article class="card gold">
+          <p class="kicker">Commercial test</p>
+          <h3>When would custom silicon earn its place?</h3>
+          <p><code>break-even units = total custom-silicon NRE ÷ per-unit saving</code></p>
+          <p>Then add yield loss, packaging, inventory, respins, certification, lifetime software support and financing risk.</p>
+          <div class="callout aqua"><p><strong>Open research can start cheaply.</strong> Open PDKs, Tiny Tapeout and MPW shuttles are valuable for learning on mature nodes. They do not make a production 7 nm device cheap or simple.</p></div>
+        </article>
+      </div>
+      <div class="narrow">
+        <nav class="page-nav" aria-label="Previous and next pages">
+          <a href="index.html"><small>Previous</small>← Overview</a>
+          <a href="harness.html"><small>Next</small>The modelling harness →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-grid">
+    <p><strong>Aura Direct Hardware</strong><br>Node names and vendor performance claims are not cross-vendor guarantees. See the source register for evidence and caveats.</p>
+    <div class="footer-links"><a href="sources.html">Sources</a><a href="governance.html">Governance</a><a href="https://github.com/auraofintelligence/aura-direct-hardware">GitHub</a></div>
+  </div></footer>
+  <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top">↑</button>
+</body>
+</html>
