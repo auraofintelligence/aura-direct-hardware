@@ -12,6 +12,6 @@ Unless a source or asset says otherwise, original written content and original c
 
 ## Future hardware design files
 
-Hardware design files added later should identify their licence individually. The intended default is [CERN Open Hardware Licence Version 2 — Permissive](https://ohwr.org/cern_ohl_p_v2.txt).
+Hardware design files added later should identify their licence individually. The intended default is [CERN Open Hardware Licence Version 2: Permissive](https://ohwr.org/cern_ohl_p_v2.txt).
 
 Third-party names, trademarks, quotations and linked material remain the property of their respective owners. A link is evidence or context, not an endorsement or licence grant.

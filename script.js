@@ -64,7 +64,7 @@ document.querySelectorAll('.table-wrap').forEach((wrapper, index) => {
   const cue = document.createElement('p');
   cue.className = 'table-cue';
   cue.id = `table-cue-${index + 1}`;
-  cue.textContent = 'Scrollable table — swipe sideways or use the keyboard to see every column.';
+  cue.textContent = 'Scrollable table: swipe sideways or use the keyboard to see every column.';
   wrapper.before(cue);
   wrapper.tabIndex = 0;
   wrapper.setAttribute('role', 'region');
